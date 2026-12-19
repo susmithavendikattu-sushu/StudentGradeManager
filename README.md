@@ -66,8 +66,7 @@ Learning Outcomes
 Through this project, I practised Java programming, object-oriented concepts, collections, input validation, and problem-solving skills.
 
 Author
-
-Sasmi Vendikattu
+ Vendikattu
 
 GitHub: https://github.com/susmithavendikattu-sushu
 
