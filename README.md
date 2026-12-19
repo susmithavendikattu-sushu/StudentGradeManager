@@ -1,32 +1,76 @@
-VirtualWorks Java Development internship
-Task 1: Student Grade Manager (Console)
-============================================================
+Student Grade Manager
 
-A starter class, sample input with invalid answers and the expected results.
+About the Project
 
-WHAT IS INSIDE
---------------
-- GradeManager.java
-    A starter that compiles: the Student class, input reading and the main flow, with TODOs
-    for the calculations, validation, report and search.
-- expected_results.md
-    The totals, percentages, grades and topper your program should print for
-    sample_input.txt.
-- sample_input.txt
-    Answers for 6 fictional students, including invalid ones the program must reject. Run:
-    java GradeManager < sample_input.txt
+Student Grade Manager is a Java-based console application developed to manage student marks and academic performance.
 
-USEFUL LINKS
-------------
-- Eclipse Temurin JDK: https://adoptium.net/
-    Free Java (JDK) download
-- Java API documentation: https://docs.oracle.com/en/java/javase/21/docs/api/
+It calculates total marks, percentages, grades, identifies the class topper, and allows users to search for students using their roll numbers.
 
-HOW TO USE THESE FILES
-----------------------
-1. Install a JDK (Java 17 or newer).
-2. Complete the TODOs in GradeManager.java, then compile: javac GradeManager.java
-3. Run java GradeManager < sample_input.txt and compare the output with expected_results.md.
+Features
 
-These files were made by VirtualWorks for internship practice. You may use them in this
-task and show your finished work in your portfolio.
+- Add student details.
+- Enter marks for five subjects.
+- Calculate total marks and percentage.
+- Automatically calculate student grades.
+- Display a complete student report.
+- Identify the class topper.
+- Search students by roll number.
+- Validate user input.
+- Prevent duplicate roll numbers.
+
+Technologies Used
+
+- Programming Language: Java
+- Concepts: OOP, Arrays, ArrayList, HashSet, Loops, Methods and Exception Handling.
+
+Grade Criteria
+
+Percentage| Grade
+90–100%| A
+75–89%| B
+60–74%| C
+40–59%| D
+Below 40%| F
+
+How to Run the Project
+
+Step 1: Clone the repository.
+
+git clone https://github.com/susmithavendikattu-sushu/StudentGradeManager.git
+
+Step 2: Open the project folder.
+
+cd StudentGradeManager
+
+Step 3: Compile the Java program.
+
+javac GradeManager.java
+
+Step 4: Run the program.
+
+java GradeManager
+
+To run using the sample input file:
+
+java GradeManager < sample_input.txt
+
+Project Files
+
+- "GradeManager.java" – Main Java application.
+- "README.md" – Project documentation.
+- "sample_input.txt" – Sample input data.
+- "expected_result.md" – Expected program output.
+
+Learning Outcomes
+
+Through this project, I practised Java programming, object-oriented concepts, collections, input validation, and problem-solving skills.
+
+Author
+
+Sasmi Vendikattu
+
+GitHub: https://github.com/susmithavendikattu-sushu
+
+---
+
+This project was developed as part of Java Development Internship practice.
